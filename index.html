@@ -3,26 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Acervo audiovisual e documental de Natália Xavier Pereira da Costa, Diretora de Mídia e Educação da MultiRio." />
-  <title>Natália Xavier • Release Audiovisual MultiRio</title>
+  <meta name="description" content="Portfólio audiovisual e documental de Natália Xavier Pereira da Costa, Diretora de Mídia e Educação da MultiRio." />
+  <title>Natália Xavier • Acervo Audiovisual &amp; Editorial | MultiRio</title>
+
+  <!-- Tipografia Editorial: Newsreader + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
   <style>
     :root {
-      --bg-page: #0b0d13;
-      --bg-container: #11141e;
-      --bg-header: #0e111a;
-      --bg-card: #171b27;
-      --bg-card-hover: #1d2232;
-      --border-subtle: #23283a;
-      --border-card: #262d40;
-      --accent-red: #e50914;
-      --accent-red-hover: #f6121d;
-      --accent-blue: #38bdf8;
-      --accent-cyan: #66ccff;
-      --text-primary: #ffffff;
-      --text-secondary: #f5f7fa;
-      --text-body: #b8c1d4;
-      --text-muted: #8e99b0;
-      --text-card: #a8b0c2;
+      --bg-paper: #F7F5F0;
+      --bg-surface: #FFFFFF;
+      --bg-tint: #EFECE4;
+      --ink-primary: #141518;
+      --ink-secondary: #434750;
+      --ink-muted: #6E7380;
+      --border-hairline: #DED9CE;
+      --border-strong: #C8C1B4;
+      --brand-cobalt: #0057B8;
+      --brand-terracotta: #C84B31;
+      --font-serif: 'Newsreader', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
     }
 
     * {
@@ -32,867 +34,1044 @@
     }
 
     body {
-      background-color: var(--bg-page);
-      color: var(--text-secondary);
-      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-      line-height: 1.5;
-      padding: 24px 16px;
+      background-color: var(--bg-paper);
+      color: var(--ink-primary);
+      font-family: var(--font-sans);
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
     }
 
-    .page-wrapper {
-      max-width: 1120px;
-      margin: 0 auto;
-      background-color: var(--bg-container);
-      border: 1px solid var(--border-subtle);
-      border-radius: 18px;
-      overflow: hidden;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+    a {
+      color: inherit;
     }
 
-    /* Top Bar */
-    .topbar {
+    .container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Barra Superior Editorial */
+    .masthead {
+      border-bottom: 1px solid var(--border-hairline);
+      background-color: rgba(247, 245, 240, 0.94);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 40;
+    }
+
+    .masthead-inner {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      padding: 16px 28px;
-      background-color: var(--bg-header);
-      border-bottom: 1px solid var(--border-subtle);
-      gap: 12px;
+      height: 62px;
+      gap: 16px;
     }
 
-    .topbar-brand {
+    .masthead-left {
       display: flex;
       align-items: center;
-      gap: 10px;
-    }
-
-    .badge-release {
-      background-color: var(--accent-red);
-      color: var(--text-primary);
-      font-weight: 800;
-      font-size: 11px;
-      letter-spacing: 1px;
-      padding: 5px 10px;
-      border-radius: 5px;
+      gap: 12px;
+      font-size: 12px;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
-    }
-
-    .brand-name {
-      color: var(--text-secondary);
       font-weight: 700;
-      font-size: 15px;
     }
 
-    .btn-portal-top {
+    .masthead-kicker {
+      color: var(--brand-terracotta);
+    }
+
+    .masthead-divider {
+      color: var(--border-strong);
+    }
+
+    .masthead-sub {
+      color: var(--ink-secondary);
+      font-weight: 600;
+    }
+
+    .masthead-link {
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      background-color: #1e2436;
-      color: var(--accent-cyan);
-      text-decoration: none;
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 600;
-      padding: 7px 14px;
+      color: var(--ink-primary);
+      text-decoration: none;
+      padding: 7px 15px;
+      border: 1px solid var(--border-strong);
       border-radius: 999px;
-      border: 1px solid #2e3750;
-      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+      background-color: var(--bg-surface);
+      transition: all 0.2s ease;
     }
 
-    .btn-portal-top:hover {
-      background-color: #273047;
-      border-color: var(--accent-cyan);
-      transform: translateY(-1px);
+    .masthead-link:hover {
+      border-color: var(--brand-cobalt);
+      color: var(--brand-cobalt);
     }
 
-    /* Hero Section */
+    /* Hero Editorial Assimétrico */
     .hero {
-      padding: 32px 28px;
-      background: linear-gradient(135deg, #161b2a 0%, #0f121b 100%);
-      border-bottom: 1px solid var(--border-subtle);
+      padding: 48px 0 44px;
+      border-bottom: 1px solid var(--border-hairline);
     }
 
-    .hero-top {
-      display: flex;
-      align-items: flex-start;
-      gap: 24px;
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 240px 1fr;
+      gap: 40px;
+      align-items: start;
     }
 
-    .hero-avatar-link {
-      flex-shrink: 0;
+    .portrait-frame {
+      position: relative;
+    }
+
+    .portrait-link {
       display: block;
-      border-radius: 16px;
+      border-radius: 4px;
       overflow: hidden;
     }
 
-    .hero-avatar {
-      width: 156px;
-      height: 156px;
+    .portrait-img {
+      width: 100%;
+      aspect-ratio: 4 / 5;
       object-fit: cover;
       object-position: center top;
-      border-radius: 16px;
-      border: 2px solid var(--accent-red);
+      border-radius: 4px;
       display: block;
-      transition: transform 0.25s ease;
+      background-color: var(--bg-tint);
+      border: 1px solid var(--border-hairline);
+      transition: transform 0.3s ease;
     }
 
-    .hero-avatar-link:hover .hero-avatar {
-      transform: scale(1.03);
+    .portrait-link:hover .portrait-img {
+      transform: scale(1.02);
     }
 
-    .hero-info {
-      flex: 1;
-      min-width: 0;
+    .portrait-caption {
+      margin-top: 10px;
+      font-size: 11px;
+      color: var(--ink-muted);
+      letter-spacing: 0.03em;
+      display: flex;
+      justify-content: space-between;
     }
 
-    .hero-role {
+    .hero-eyebrow {
       display: inline-block;
-      background-color: #3a141b;
-      border: 1px solid var(--accent-red);
-      color: #ff7b82;
       font-size: 11px;
       font-weight: 700;
-      letter-spacing: 0.8px;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
-      padding: 4px 12px;
-      border-radius: 999px;
+      color: var(--brand-cobalt);
       margin-bottom: 10px;
     }
 
-    .hero-title {
-      font-size: clamp(22px, 3vw, 28px);
-      line-height: 1.2;
-      font-weight: 800;
-      color: var(--text-primary);
-      margin-bottom: 8px;
+    .hero-name {
+      font-family: var(--font-serif);
+      font-size: clamp(32px, 4.2vw, 48px);
+      font-weight: 600;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--ink-primary);
+      margin-bottom: 14px;
     }
 
-    .hero-tags {
-      color: var(--accent-blue);
-      font-size: 13px;
-      font-weight: 600;
-      margin-bottom: 16px;
+    .hero-pillars {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .pillar-tag {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+      background-color: var(--bg-tint);
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+
+    .hero-bio {
+      font-size: 15px;
+      line-height: 1.7;
+      color: var(--ink-secondary);
+      max-width: 74ch;
+      margin-bottom: 26px;
     }
 
     .hero-actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .btn-primary,
-    .btn-secondary {
-      display: inline-flex;
       align-items: center;
-      gap: 6px;
-      text-decoration: none;
-      font-size: 13px;
-      padding: 9px 16px;
-      border-radius: 7px;
-      transition: all 0.2s ease;
-    }
-
-    .btn-primary {
-      background-color: var(--accent-red);
-      color: var(--text-primary);
-      font-weight: 700;
-    }
-
-    .btn-primary:hover {
-      background-color: var(--accent-red-hover);
-      transform: translateY(-1px);
-    }
-
-    .btn-secondary {
-      background-color: #202638;
-      color: var(--text-secondary);
-      font-weight: 600;
-      border: 1px solid #323b54;
-    }
-
-    .btn-secondary:hover {
-      background-color: #2a3249;
-      border-color: #4a5678;
-      transform: translateY(-1px);
-    }
-
-    .hero-bio {
-      margin-top: 20px;
-      font-size: 14px;
-      line-height: 1.65;
-      color: var(--text-body);
-    }
-
-    /* Content Sections & Carousels */
-    .content-body {
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      gap: 34px;
-    }
-
-    .carousel-section {
-      position: relative;
-    }
-
-    .section-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      margin-bottom: 14px;
       gap: 12px;
     }
 
-    .section-title {
-      font-size: 18px;
-      font-weight: 700;
-      color: var(--text-primary);
-      margin-bottom: 2px;
+    .btn-editorial-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--ink-primary);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 11px 20px;
+      border-radius: 4px;
+      text-decoration: none;
+      transition: background-color 0.2s ease, transform 0.15s ease;
     }
 
-    .section-subtitle {
-      font-size: 12px;
-      color: var(--text-muted);
+    .btn-editorial-primary:hover {
+      background-color: var(--brand-cobalt);
+      transform: translateY(-1px);
+    }
+
+    .btn-editorial-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background-color: transparent;
+      color: var(--ink-primary);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 18px;
+      border-radius: 4px;
+      border: 1px solid var(--border-strong);
+      text-decoration: none;
+      transition: all 0.2s ease;
+    }
+
+    .btn-editorial-secondary:hover {
+      border-color: var(--ink-primary);
+      background-color: var(--bg-surface);
+    }
+
+    /* Seções e Carrosséis */
+    .carousel-section {
+      padding: 36px 0 40px;
+      border-bottom: 1px solid var(--border-hairline);
+    }
+
+    .carousel-section:last-of-type {
+      border-bottom: none;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 20px;
+      gap: 16px;
+    }
+
+    .section-heading {
+      font-family: var(--font-serif);
+      font-size: 27px;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+      color: var(--ink-primary);
+      line-height: 1.2;
+      margin-bottom: 4px;
+    }
+
+    .section-note {
+      font-size: 13px;
+      color: var(--ink-muted);
     }
 
     .carousel-controls {
       display: flex;
-      gap: 6px;
+      gap: 8px;
       flex-shrink: 0;
     }
 
     .nav-btn {
-      width: 32px;
-      height: 32px;
-      border-radius: 8px;
-      border: 1px solid var(--border-card);
-      background-color: var(--bg-card);
-      color: var(--text-secondary);
-      font-size: 16px;
-      font-weight: 700;
+      width: 36px;
+      height: 36px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background-color: var(--bg-surface);
+      color: var(--ink-primary);
+      font-size: 18px;
+      line-height: 1;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      transition: background-color 0.2s ease, border-color 0.2s ease;
+      transition: all 0.2s ease;
     }
 
     .nav-btn:hover {
-      background-color: #252c40;
-      border-color: #455173;
+      border-color: var(--ink-primary);
+      background-color: var(--ink-primary);
+      color: #FFFFFF;
     }
 
     .carousel-track {
       display: flex;
-      gap: 16px;
+      gap: 22px;
       overflow-x: auto;
       scroll-snap-type: x mandatory;
       scroll-behavior: smooth;
-      padding-bottom: 14px;
+      padding-bottom: 16px;
       -webkit-overflow-scrolling: touch;
     }
 
-    /* Custom Scrollbar for Desktop Browsers */
+    /* Barra de rolagem discreta e elegante */
     .carousel-track::-webkit-scrollbar {
-      height: 7px;
+      height: 6px;
     }
 
     .carousel-track::-webkit-scrollbar-track {
-      background: #0e111a;
+      background: var(--bg-tint);
       border-radius: 999px;
     }
 
     .carousel-track::-webkit-scrollbar-thumb {
-      background: #2b334a;
+      background: var(--border-strong);
       border-radius: 999px;
     }
 
     .carousel-track::-webkit-scrollbar-thumb:hover {
-      background: #3e4969;
+      background: var(--ink-muted);
     }
 
-    /* Video Cards */
-    .video-card {
-      flex: 0 0 262px;
+    /* Cards Horizontais 16:9 */
+    .article-card {
+      flex: 0 0 320px;
       scroll-snap-align: start;
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-card);
-      border-radius: 12px;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 6px;
       overflow: hidden;
       display: flex;
       flex-direction: column;
-      transition: transform 0.22s ease, border-color 0.22s ease, background-color 0.22s ease;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
     }
 
-    .video-card:hover {
-      transform: translateY(-4px);
-      border-color: #3d4866;
-      background-color: var(--bg-card-hover);
+    .article-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+      box-shadow: 0 10px 24px rgba(20, 21, 24, 0.06);
     }
 
-    .card-thumb-link {
+    .thumb-link {
       display: block;
       position: relative;
       aspect-ratio: 16 / 9;
       overflow: hidden;
-      background-color: #0b0d13;
+      background-color: #141518;
+      text-decoration: none;
     }
 
-    .card-thumb {
+    .thumb-link img {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      display: block;
-      transition: transform 0.3s ease;
+      transform: scale(1.34); /* Elimina barras pretas superiores/inferiores do hqdefault */
+      transition: transform 0.35s ease;
     }
 
-    .video-card:hover .card-thumb {
-      transform: scale(1.04);
+    .article-card:hover .thumb-link img {
+      transform: scale(1.4);
     }
 
-    .card-body {
-      padding: 14px;
+    .play-pill {
+      position: absolute;
+      bottom: 12px;
+      left: 12px;
+      background-color: rgba(20, 21, 24, 0.86);
+      color: #FFFFFF;
+      font-size: 11px;
+      font-weight: 600;
+      padding: 5px 10px;
+      border-radius: 4px;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      backdrop-filter: blur(4px);
+    }
+
+    .card-content {
+      padding: 20px;
       display: flex;
       flex-direction: column;
       flex: 1;
     }
 
-    .card-badge {
-      align-self: flex-start;
-      font-size: 10px;
+    .meta-label {
+      font-size: 11px;
       font-weight: 700;
-      padding: 3px 8px;
-      border-radius: 4px;
+      letter-spacing: 0.07em;
       text-transform: uppercase;
+      color: var(--brand-cobalt);
       margin-bottom: 8px;
     }
 
-    .badge-blue {
-      background-color: #0284c7;
-      color: var(--text-primary);
+    .meta-label.terracotta {
+      color: var(--brand-terracotta);
     }
 
-    .badge-slate {
-      background-color: #262d40;
-      color: #e2e8f0;
+    .card-heading {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 600;
+      line-height: 1.25;
+      color: var(--ink-primary);
+      margin-bottom: 10px;
     }
 
-    .badge-red {
-      background-color: var(--accent-red);
-      color: var(--text-primary);
+    .card-heading a {
+      text-decoration: none;
+      transition: color 0.15s ease;
     }
 
-    .card-title {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--text-primary);
-      line-height: 1.35;
-      margin-bottom: 8px;
+    .card-heading a:hover {
+      color: var(--brand-cobalt);
     }
 
-    .card-desc {
-      font-size: 12px;
-      color: var(--text-card);
-      line-height: 1.5;
-      margin-bottom: 14px;
+    .card-excerpt {
+      font-size: 13.5px;
+      line-height: 1.56;
+      color: var(--ink-secondary);
+      margin-bottom: 18px;
       flex: 1;
     }
 
-    .card-actions {
+    .card-footer {
       display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: auto;
-    }
-
-    .btn-yt,
-    .btn-web {
-      display: inline-flex;
       align-items: center;
-      gap: 4px;
-      text-decoration: none;
-      font-size: 11px;
-      padding: 6px 10px;
-      border-radius: 5px;
-      transition: opacity 0.2s ease, transform 0.15s ease;
-    }
-
-    .btn-yt {
-      background-color: var(--accent-red);
-      color: var(--text-primary);
-      font-weight: 700;
-    }
-
-    .btn-web {
-      background-color: #1e293b;
-      color: var(--accent-cyan);
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-hairline);
+      font-size: 12.5px;
       font-weight: 600;
     }
 
-    .btn-yt:hover,
-    .btn-web:hover {
-      opacity: 0.9;
-      transform: translateY(-1px);
+    .action-watch {
+      text-decoration: none;
+      font-weight: 700;
+      color: var(--ink-primary);
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: color 0.15s ease;
+    }
+
+    .action-watch:hover {
+      color: var(--brand-cobalt);
+    }
+
+    .action-read {
+      color: var(--ink-muted);
+      text-decoration: none;
+      transition: color 0.15s ease;
+    }
+
+    .action-read:hover {
+      color: var(--brand-terracotta);
+      text-decoration: underline;
+    }
+
+    /* Cards Verticais para o Carrossel de Shorts */
+    .short-card {
+      flex: 0 0 256px;
+      scroll-snap-align: start;
+      background-color: var(--bg-surface);
+      border: 1px solid var(--border-hairline);
+      border-radius: 6px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .short-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-strong);
+      box-shadow: 0 10px 24px rgba(20, 21, 24, 0.06);
+    }
+
+    .short-poster {
+      display: block;
+      position: relative;
+      aspect-ratio: 9 / 13;
+      overflow: hidden;
+      background-color: #141518;
+      text-decoration: none;
+    }
+
+    .short-poster img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.35s ease;
+    }
+
+    .short-card:hover .short-poster img {
+      transform: scale(1.04);
+    }
+
+    .short-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(15, 16, 20, 0.88) 0%, rgba(15, 16, 20, 0.2) 55%, transparent 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 16px;
+      color: #FFFFFF;
+    }
+
+    .short-tag {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #F4C4B8;
+      margin-bottom: 5px;
+    }
+
+    .short-title {
+      font-family: var(--font-serif);
+      font-size: 17px;
+      font-weight: 600;
+      line-height: 1.25;
+      color: #FFFFFF;
+    }
+
+    .short-meta {
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .short-desc {
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--ink-secondary);
     }
 
     /* Footer */
-    .footer {
-      padding: 18px 28px;
-      background-color: var(--bg-header);
-      border-top: 1px solid var(--border-subtle);
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 12px;
+    .editorial-footer {
+      border-top: 1px solid var(--border-hairline);
+      padding: 32px 0 48px;
+      margin-top: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12.5px;
+      color: var(--ink-muted);
     }
 
-    /* Responsive Adjustments */
+    /* Responsividade */
+    @media (max-width: 820px) {
+      .hero-grid {
+        grid-template-columns: 190px 1fr;
+        gap: 26px;
+      }
+    }
+
     @media (max-width: 640px) {
-      body {
-        padding: 10px 8px;
+      .container {
+        padding: 0 18px;
       }
-
-      .topbar,
-      .hero,
-      .content-body,
-      .footer {
-        padding-left: 16px;
-        padding-right: 16px;
+      .hero {
+        padding: 32px 0;
       }
-
-      .hero-top {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
       }
-
-      .hero-avatar {
-        width: 136px;
-        height: 136px;
+      .portrait-frame {
+        max-width: 210px;
       }
-
-      .hero-actions {
-        justify-content: center;
-      }
-
       .carousel-controls {
         display: none;
       }
-
-      .video-card {
-        flex: 0 0 245px;
+      .article-card {
+        flex: 0 0 282px;
+      }
+      .short-card {
+        flex: 0 0 232px;
       }
     }
   </style>
 </head>
 <body>
 
-  <div class="page-wrapper">
-
-    <!-- Top Bar -->
-    <header class="topbar">
-      <div class="topbar-brand">
-        <span class="badge-release">RELEASE</span>
-        <span class="brand-name">Natália Xavier</span>
+  <!-- Barra Superior Editorial -->
+  <header class="masthead">
+    <div class="container masthead-inner">
+      <div class="masthead-left">
+        <span class="masthead-kicker">Dossiê Audiovisual</span>
+        <span class="masthead-divider">/</span>
+        <span class="masthead-sub">MultiRio • 2025–2026</span>
       </div>
-      <a href="https://multi.rio/index.php/estrutura" target="_blank" rel="noopener noreferrer" class="btn-portal-top">
-        🌐 Portal MultiRio
+      <a href="https://www.linkedin.com/in/nataliaxavier/" target="_blank" rel="noopener noreferrer" class="masthead-link">
+        linkedin ↗
       </a>
-    </header>
+    </div>
+  </header>
 
-    <!-- Hero Section -->
+  <main class="container">
+
+    <!-- Apresentação Editorial -->
     <section class="hero">
-      <div class="hero-top">
-        <a href="https://multi.rio/index.php/estrutura" target="_blank" rel="noopener noreferrer" class="hero-avatar-link">
-          <img
-            src="https://multi.rio/media/mod_mr_estrutura/equipe/natalia.png"
-            alt="Natália Xavier Pereira da Costa"
-            class="hero-avatar"
-          />
-        </a>
+      <div class="hero-grid">
+        <figure class="portrait-frame">
+          <a href="https://multi.rio/index.php/estrutura" target="_blank" rel="noopener noreferrer" class="portrait-link">
+            <img
+              src="https://multi.rio/media/mod_mr_estrutura/equipe/natalia.png"
+              alt="Natália Xavier Pereira da Costa"
+              class="portrait-img"
+            />
+          </a>
+          <figcaption class="portrait-caption">
+            <span>Mídia e Educação</span>
+            <span>MultiRio</span>
+          </figcaption>
+        </figure>
 
-        <div class="hero-info">
-          <div class="hero-role">Diretora de Mídia e Educação da MultiRio</div>
-          <h1 class="hero-title">Natália Xavier Pereira da Costa</h1>
-          <div class="hero-tags">
-            Mídia e Educação • Inteligência Artificial • Formação Docente • Inclusão
+        <div>
+          <span class="hero-eyebrow">Diretora de Mídia e Educação da MultiRio</span>
+          <h1 class="hero-name">Natália Xavier Pereira da Costa</h1>
+
+          <div class="hero-pillars">
+            <span class="pillar-tag">Mídia e Educação</span>
+            <span class="pillar-tag">Inteligência Artificial</span>
+            <span class="pillar-tag">Formação Docente</span>
+            <span class="pillar-tag">Educação Inclusiva</span>
           </div>
+
+          <p class="hero-bio">
+            Diretora de Mídia e Educação da MultiRio. Doutoranda em Humanidades, Culturas e Artes e mestre em Ensino de Ciências, possui especializações em Psicopedagogia, Gestão Escolar, Design Instrucional, Planejamento, Implementação e Gestão em EaD e LIBRAS. Com mais de 15 anos de atuação em Educação e Gestão Pública, foi diretora da Escola da Cultura na Secretaria de Estado e Cultura Criativa do Governo do Estado do RJ e diretora do Departamento do Sistema de Gestão Educacional na SME de Duque de Caxias. Atua também como professora da Rede Municipal de Duque de Caxias e coordenadora de Pedagogia na Afya Unigranrio.
+          </p>
+
           <div class="hero-actions">
-            <a href="https://www.youtube.com/shorts/8KvGMxDWrO0" target="_blank" rel="noopener noreferrer" class="btn-primary">
-              ▶ Assistir Institucional
+            <a href="https://www.youtube.com/shorts/8KvGMxDWrO0" target="_blank" rel="noopener noreferrer" class="btn-editorial-primary">
+              ▶ Assistir Institucional MultiRio ↗
             </a>
-            <a href="https://multi.rio/index.php/estrutura" target="_blank" rel="noopener noreferrer" class="btn-secondary">
-              🌐 Biografia Completa
-            </a>
-          </div>
-        </div>
+            </div>
       </div>
-
-      <p class="hero-bio">
-        Diretora de Mídia e Educação da MultiRio. Doutoranda em Humanidades, Culturas e Artes e mestre em Ensino de Ciências, possui especializações em Psicopedagogia, Gestão Escolar, Design Instrucional, Planejamento, Implementação e Gestão em EaD e LIBRAS. Com mais de 15 anos de atuação em Educação e Gestão Pública, foi diretora da Escola da Cultura na Secretaria de Estado e Cultura Criativa do Governo do Estado do RJ e diretora do Departamento do Sistema de Gestão Educacional na SME de Duque de Caxias. Atua também como professora da Rede Municipal de Duque de Caxias e coordenadora de Pedagogia na Afya Unigranrio.
-      </p>
     </section>
 
-    <!-- Carousels -->
-    <main class="content-body">
-
-      <!-- CARROSSEL 1: SÉRIE AÍ, PROF! -->
-      <section class="carousel-section" aria-labelledby="sec-aiprof">
-        <div class="section-header">
-          <div>
-            <h2 id="sec-aiprof" class="section-title">🤖 Série "Aí, Prof!" — IA na Prática Docente</h2>
-            <p class="section-subtitle">Deslize ou use as setas para ver todos os episódios →</p>
-          </div>
-          <div class="carousel-controls">
-            <button type="button" class="nav-btn" aria-label="Anterior" onclick="scrollCarousel('track-1', -1)">‹</button>
-            <button type="button" class="nav-btn" aria-label="Próximo" onclick="scrollCarousel('track-1', 1)">›</button>
-          </div>
+    <!-- CARROSSEL 1: SÉRIE AÍ, PROF! (IA NA PRÁTICA DOCENTE) -->
+    <section class="carousel-section" aria-labelledby="sec-aiprof">
+      <div class="section-head">
+        <div>
+          <h2 id="sec-aiprof" class="section-heading">Série "Aí, Prof!" — IA na Prática Docente</h2>
+          <p class="section-note">Deslize ou use as setas para navegar pelos episódios →</p>
         </div>
-
-        <div class="carousel-track" id="track-1">
-          <!-- Card 1 -->
-          <article class="video-card">
-            <a href="https://youtu.be/e0S_L1dbIf0" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/e0S_L1dbIf0/hqdefault.jpg" alt="Apresentação Aí Prof!" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-blue">▶ Apresentação</span>
-              <h3 class="card-title">Apresentação da Plataforma Aí, Prof!</h3>
-              <p class="card-desc">Natália Xavier apresenta o site da plataforma Aí, Prof! e seus recursos de apoio à prática docente.</p>
-              <div class="card-actions">
-                <a href="https://youtu.be/e0S_L1dbIf0" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 2 -->
-          <article class="video-card">
-            <a href="https://youtu.be/U7jqKwmkU-E?si=fCWBI6Ro-jYZwIIT" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/U7jqKwmkU-E/hqdefault.jpg" alt="Afinal, o que é um prompt?" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-slate">▶ Aí, Prof! • Ep. 1</span>
-              <h3 class="card-title">Afinal, o que é um prompt?</h3>
-              <p class="card-desc">Explica como funcionam os comandos enviados à IA e orienta professores a informar objetivos pedagógicos sem textos extensos.</p>
-              <div class="card-actions">
-                <a href="https://youtu.be/U7jqKwmkU-E?si=fCWBI6Ro-jYZwIIT" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 3 -->
-          <article class="video-card">
-            <a href="https://youtu.be/JSeTDJGtei8?si=LLcoZVlwQbshy020" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/JSeTDJGtei8/hqdefault.jpg" alt="Como apresentar o contexto para a IA" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-slate">▶ Aí, Prof! • Ep. 2</span>
-              <h3 class="card-title">Como apresentar o contexto para a IA</h3>
-              <p class="card-desc">Orienta incluir ano escolar, componente e recursos nos comandos, com foco em proteção de dados e privacidade dos alunos.</p>
-              <div class="card-actions">
-                <a href="https://youtu.be/JSeTDJGtei8?si=LLcoZVlwQbshy020" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 4 -->
-          <article class="video-card">
-            <a href="https://youtu.be/9P7Y8DboYvA?si=pV1d0n3O2b2RSPLQ" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/9P7Y8DboYvA/hqdefault.jpg" alt="Roteiro AÍ, PROF!" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-slate">▶ Aí, Prof! • Ep. 3</span>
-              <h3 class="card-title">Roteiro AÍ, PROF! - Seis elementos para orientar a IA</h3>
-              <p class="card-desc">Estrutura prática com intenção pedagógica, contexto, público, limites, cuidados e formato para planos de aula.</p>
-              <div class="card-actions">
-                <a href="https://youtu.be/9P7Y8DboYvA?si=pV1d0n3O2b2RSPLQ" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 5 -->
-          <article class="video-card">
-            <a href="https://youtu.be/NZoGC4ERSz0?si=bW83qKmZPRo8fMXC" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/NZoGC4ERSz0/hqdefault.jpg" alt="Você não precisa acertar de primeira" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-slate">▶ Aí, Prof! • Ep. 4</span>
-              <h3 class="card-title">Você não precisa acertar de primeira</h3>
-              <p class="card-desc">Mostra o processo iterativo de ajustar respostas e refinar comandos até chegar ao material ideal para a turma.</p>
-              <div class="card-actions">
-                <a href="https://youtu.be/NZoGC4ERSz0?si=bW83qKmZPRo8fMXC" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-              </div>
-            </div>
-          </article>
+        <div class="carousel-controls">
+          <button type="button" class="nav-btn" aria-label="Anterior" onclick="scrollTrack('track-1', -1)">‹</button>
+          <button type="button" class="nav-btn" aria-label="Próximo" onclick="scrollTrack('track-1', 1)">›</button>
         </div>
-      </section>
+      </div>
 
-      <!-- CARROSSEL 2: DESTAQUES, LIVES & FORMAÇÃO INCLUSIVA -->
-      <section class="carousel-section" aria-labelledby="sec-destaques">
-        <div class="section-header">
-          <div>
-            <h2 id="sec-destaques" class="section-title">🎬 Destaques, Lives &amp; Formação Inclusiva</h2>
-            <p class="section-subtitle">Deslize ou use as setas para explorar →</p>
+      <div class="carousel-track" id="track-1">
+        <!-- Card 1 -->
+        <article class="article-card">
+          <a href="https://youtu.be/e0S_L1dbIf0" target="_blank" rel="noopener noreferrer" class="thumb-link">
+            <img src="https://img.youtube.com/vi/e0S_L1dbIf0/hqdefault.jpg" alt="Apresentação Aí Prof!" loading="lazy" />
+            <span class="play-pill">▶ YouTube</span>
+          </a>
+          <div class="card-content">
+            <span class="meta-label">Apresentação</span>
+            <h3 class="card-heading">
+              <a href="https://youtu.be/e0S_L1dbIf0" target="_blank" rel="noopener noreferrer">Apresentação da Plataforma Aí, Prof!</a>
+            </h3>
+            <p class="card-excerpt">Natália Xavier apresenta o site da plataforma Aí, Prof! e seus recursos de apoio à prática docente.</p>
+            <div class="card-footer">
+              <a href="https://youtu.be/e0S_L1dbIf0" target="_blank" rel="noopener noreferrer" class="action-watch">▶ Assistir no YouTube ↗</a>
+            </div>
           </div>
-          <div class="carousel-controls">
-            <button type="button" class="nav-btn" aria-label="Anterior" onclick="scrollCarousel('track-2', -1)">‹</button>
-            <button type="button" class="nav-btn" aria-label="Próximo" onclick="scrollCarousel('track-2', 1)">›</button>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="article-card">
+          <a href="https://youtu.be/U7jqKwmkU-E?si=fCWBI6Ro-jYZwIIT" target="_blank" rel="noopener noreferrer" class="thumb-link">
+            <img src="https://img.youtube.com/vi/U7jqKwmkU-E/hqdefault.jpg" alt="Afinal, o que é um prompt?" loading="lazy" />
+            <span class="play-pill">▶ Episódio 1</span>
+          </a>
+          <div class="card-content">
+            <span class="meta-label">Aí, Prof! • Ep. 1</span>
+            <h3 class="card-heading">
+              <a href="https://youtu.be/U7jqKwmkU-E?si=fCWBI6Ro-jYZwIIT" target="_blank" rel="noopener noreferrer">Afinal, o que é um prompt?</a>
+            </h3>
+            <p class="card-excerpt">Explica como funcionam os comandos enviados à IA e orienta professores a informar objetivos pedagógicos sem textos extensos.</p>
+            <div class="card-footer">
+              <a href="https://youtu.be/U7jqKwmkU-E?si=fCWBI6Ro-jYZwIIT" target="_blank" rel="noopener noreferrer" class="action-watch">▶ Assistir no YouTube ↗</a>
+            </div>
           </div>
-        </div>
+        </article>
 
-        <div class="carousel-track" id="track-2">
-          <!-- Card 6 -->
-          <article class="video-card">
-            <a href="https://www.youtube.com/live/WaYwa39qV3A?si=7jY_9YpqQFagjjns" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/WaYwa39qV3A/hqdefault.jpg" alt="Semana de Educação Midiática" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-blue">🔴 Live • Ed. Midiática</span>
-              <h3 class="card-title">Educação Midiática e IA: como formar sujeitos críticos?</h3>
-              <p class="card-desc">Semana Brasileira de Educação Midiática com Gi Santos, Patrícia Travassos, Natália Xavier e Angelina Moreira.</p>
-              <div class="card-actions">
-                <a href="https://www.youtube.com/live/WaYwa39qV3A?si=7jY_9YpqQFagjjns" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-                <a href="https://multi.rio/index.php/noticias/18777-multirio-semana-brasileira-educacao-midiatica" target="_blank" rel="noopener noreferrer" class="btn-web">🌐 Portal</a>
-              </div>
+        <!-- Card 3 -->
+        <article class="article-card">
+          <a href="https://youtu.be/JSeTDJGtei8?si=LLcoZVlwQbshy020" target="_blank" rel="noopener noreferrer" class="thumb-link">
+            <img src="https://img.youtube.com/vi/JSeTDJGtei8/hqdefault.jpg" alt="Como apresentar o contexto para a IA" loading="lazy" />
+            <span class="play-pill">▶ Episódio 2</span>
+          </a>
+          <div class="card-content">
+            <span class="meta-label">Aí, Prof! • Ep. 2</span>
+            <h3 class="card-heading">
+              <a href="https://youtu.be/JSeTDJGtei8?si=LLcoZVlwQbshy020" target="_blank" rel="noopener noreferrer">Como apresentar o contexto para a IA</a>
+            </h3>
+            <p class="card-excerpt">Orienta incluir ano escolar, componente e recursos nos comandos, com foco em proteção de dados e privacidade dos alunos.</p>
+            <div class="card-footer">
+              <a href="https://youtu.be/JSeTDJGtei8?si=LLcoZVlwQbshy020" target="_blank" rel="noopener noreferrer" class="action-watch">▶ Assistir no YouTube ↗</a>
             </div>
-          </article>
-
-          <!-- Card 7 -->
-          <article class="video-card">
-            <a href="https://youtu.be/cKwI5gjOwfA?si=_hvAkoPBsPcPzIsT" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/cKwI5gjOwfA/hqdefault.jpg" alt="Rio Innovation Week 2026" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-slate">▶ Rio Innovation Week</span>
-              <h3 class="card-title">Tecnologia para Todos: A IA na Educação Inclusiva</h3>
-              <p class="card-desc">Painel no Inclusive Talks com Natália Xavier, Angelina Moreira e Caio Abitbol sobre acessibilidade e personalização.</p>
-              <div class="card-actions">
-                <a href="https://youtu.be/cKwI5gjOwfA?si=_hvAkoPBsPcPzIsT" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 8 -->
-          <article class="video-card">
-            <a href="https://youtu.be/9zNYNB3U56U" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/9zNYNB3U56U/hqdefault.jpg" alt="TEA: Conhecer para Incluir" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-slate">▶ Multiplica • Inclusão</span>
-              <h3 class="card-title">Apresentação do curso 'TEA: Conhecer para Incluir'</h3>
-              <p class="card-desc">Boas-vindas de Natália Xavier na plataforma Multiplica para formação gratuita e inclusiva de educadores e famílias.</p>
-              <div class="card-actions">
-                <a href="https://youtu.be/9zNYNB3U56U" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 9 -->
-          <article class="video-card">
-            <a href="https://youtu.be/6WNVAT0RMZc" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/6WNVAT0RMZc/hqdefault.jpg" alt="Cartografias de Boas Práticas" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-slate">▶ Certificação</span>
-              <h3 class="card-title">Cartografias de Boas Práticas da Rede</h3>
-              <p class="card-desc">Encontro em 22/01/2026 conduzido por Hellen Marques com Natália Xavier e Angelina Moreira.</p>
-              <div class="card-actions">
-                <a href="https://youtu.be/6WNVAT0RMZc" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-                <a href="https://multi.rio/index.php/noticias/18806-cartografias-multirio-certifica-pr%C3%A1ticas-e-fortalece-a-troca-na-rede" target="_blank" rel="noopener noreferrer" class="btn-web">🌐 Portal</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 10 -->
-          <article class="video-card">
-            <a href="https://youtube.com/shorts/y_BlXCgmNPY?si=UbUy3ysUIP8cbtsD" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/y_BlXCgmNPY/hqdefault.jpg" alt="Tudo Conta no FestMat" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-red">⚡ Shorts • FestMat</span>
-              <h3 class="card-title">MultiRio lança plataforma Tudo Conta no FestMat</h3>
-              <p class="card-desc">Lançamento no IMPA apresentado por Natália Xavier, Carolina Antonucci e André Glasner.</p>
-              <div class="card-actions">
-                <a href="https://youtube.com/shorts/y_BlXCgmNPY?si=UbUy3ysUIP8cbtsD" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-                <a href="https://multi.rio/index.php/material-de-estudo/18878-tudo-conta" target="_blank" rel="noopener noreferrer" class="btn-web">🌐 Portal</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 11 -->
-          <article class="video-card">
-            <a href="https://youtube.com/shorts/TDmNpekhOL4?si=B4B_alcJKGL_8ABS" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/TDmNpekhOL4/hqdefault.jpg" alt="4º Encontro Internacional" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-red">⚡ Shorts • Internacional</span>
-              <h3 class="card-title">MultiRio no 4º Encontro Internacional de Ed. Midiática</h3>
-              <p class="card-desc">Oficina na ESPM Tech sobre IA em sala de aula com Natália Xavier, Angelina Moreira e Fábio Dias de Mendonça.</p>
-              <div class="card-actions">
-                <a href="https://youtube.com/shorts/TDmNpekhOL4?si=B4B_alcJKGL_8ABS" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-                <a href="https://multi.rio/index.php/noticias/18867-multirio-participa-de-encontro-internacional-de-educacao-midiatica" target="_blank" rel="noopener noreferrer" class="btn-web">🌐 Portal</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- CARROSSEL 3: SHORTS, #TBT & CIDADANIA DIGITAL -->
-      <section class="carousel-section" aria-labelledby="sec-shorts">
-        <div class="section-header">
-          <div>
-            <h2 id="sec-shorts" class="section-title">⚡ Shorts, #TBT &amp; Cidadania Digital</h2>
-            <p class="section-subtitle">Deslize ou use as setas para explorar →</p>
           </div>
-          <div class="carousel-controls">
-            <button type="button" class="nav-btn" aria-label="Anterior" onclick="scrollCarousel('track-3', -1)">‹</button>
-            <button type="button" class="nav-btn" aria-label="Próximo" onclick="scrollCarousel('track-3', 1)">›</button>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="article-card">
+          <a href="https://youtu.be/9P7Y8DboYvA?si=pV1d0n3O2b2RSPLQ" target="_blank" rel="noopener noreferrer" class="thumb-link">
+            <img src="https://img.youtube.com/vi/9P7Y8DboYvA/hqdefault.jpg" alt="Roteiro AÍ, PROF!" loading="lazy" />
+            <span class="play-pill">▶ Episódio 3</span>
+          </a>
+          <div class="card-content">
+            <span class="meta-label">Aí, Prof! • Ep. 3</span>
+            <h3 class="card-heading">
+              <a href="https://youtu.be/9P7Y8DboYvA?si=pV1d0n3O2b2RSPLQ" target="_blank" rel="noopener noreferrer">Roteiro AÍ, PROF! — Seis elementos para orientar a IA</a>
+            </h3>
+            <p class="card-excerpt">Estrutura prática com intenção pedagógica, contexto, público, limites, cuidados e formato para planos de aula.</p>
+            <div class="card-footer">
+              <a href="https://youtu.be/9P7Y8DboYvA?si=pV1d0n3O2b2RSPLQ" target="_blank" rel="noopener noreferrer" class="action-watch">▶ Assistir no YouTube ↗</a>
+            </div>
           </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="article-card">
+          <a href="https://youtu.be/NZoGC4ERSz0?si=bW83qKmZPRo8fMXC" target="_blank" rel="noopener noreferrer" class="thumb-link">
+            <img src="https://img.youtube.com/vi/NZoGC4ERSz0/hqdefault.jpg" alt="Você não precisa acertar de primeira" loading="lazy" />
+            <span class="play-pill">▶ Episódio 4</span>
+          </a>
+          <div class="card-content">
+            <span class="meta-label">Aí, Prof! • Ep. 4</span>
+            <h3 class="card-heading">
+              <a href="https://youtu.be/NZoGC4ERSz0?si=bW83qKmZPRo8fMXC" target="_blank" rel="noopener noreferrer">Você não precisa acertar de primeira</a>
+            </h3>
+            <p class="card-excerpt">Mostra o processo iterativo de ajustar respostas e refinar comandos até chegar ao material ideal para a turma.</p>
+            <div class="card-footer">
+              <a href="https://youtu.be/NZoGC4ERSz0?si=bW83qKmZPRo8fMXC" target="_blank" rel="noopener noreferrer" class="action-watch">▶ Assistir no YouTube ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CARROSSEL 2: DESTAQUES, LIVES & FORMAÇÃO INCLUSIVA -->
+    <section class="carousel-section" aria-labelledby="sec-destaques">
+      <div class="section-head">
+        <div>
+          <h2 id="sec-destaques" class="section-heading">Destaques, Lives &amp; Formação Inclusiva</h2>
+          <p class="section-note">Seminários, painéis e lançamentos institucionais →</p>
         </div>
-
-        <div class="carousel-track" id="track-3">
-          <!-- Card 12 -->
-          <article class="video-card">
-            <a href="https://youtube.com/shorts/EOjqHNOwSKM" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/EOjqHNOwSKM/hqdefault.jpg" alt="Revolta das Crianças no Roblox" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-red">⚡ Shorts • Opinião</span>
-              <h3 class="card-title">Revolta das Crianças no Roblox: Cidadania Digital</h3>
-              <p class="card-desc">Análise de Natália Xavier sobre verificação facial, chats e Educação Midiática como caminho para ética e pensamento crítico.</p>
-              <div class="card-actions">
-                <a href="https://youtube.com/shorts/EOjqHNOwSKM" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-                <a href="https://multi.rio/index.php/pensando-educacao/18811-revolta-roblox-cidadania-digital" target="_blank" rel="noopener noreferrer" class="btn-web">🌐 Portal</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 13 -->
-          <article class="video-card">
-            <a href="https://youtube.com/shorts/yDRDWFANES0?si=aZogM2OWExxCuKSF" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/yDRDWFANES0/hqdefault.jpg" alt="Semana de Educação Midiática" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-red">⚡ Shorts • Convite</span>
-              <h3 class="card-title">Desafios da educação no mundo digital</h3>
-              <p class="card-desc">Convite para a Semana de Educação Midiática (03/11) com Giselle Santos, Natália Xavier, Angelina Moreira e Hugo Nepomuceno.</p>
-              <div class="card-actions">
-                <a href="https://youtube.com/shorts/yDRDWFANES0?si=aZogM2OWExxCuKSF" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-                <a href="https://multi.rio/index.php/noticias/18777-multirio-semana-brasileira-educacao-midiatica" target="_blank" rel="noopener noreferrer" class="btn-web">🌐 Portal</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 14 -->
-          <article class="video-card">
-            <a href="https://youtube.com/shorts/mXCVTS7MeyQ" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/mXCVTS7MeyQ/hqdefault.jpg" alt="Rotina nas férias" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-red">⚡ Shorts • Dicas</span>
-              <h3 class="card-title">Como manter a rotina das crianças nas férias? 5 dicas</h3>
-              <p class="card-desc">Orientações práticas da pedagoga Natália Xavier para pais organizarem uma rotina equilibrada no recesso escolar.</p>
-              <div class="card-actions">
-                <a href="https://youtube.com/shorts/mXCVTS7MeyQ" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 15 -->
-          <article class="video-card">
-            <a href="https://youtube.com/shorts/yolrCLssg0Y?si=Fv83XQXiCc40qcOC" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/yolrCLssg0Y/hqdefault.jpg" alt="Modelagem 3D no MultiLab" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-red">⚡ Shorts • MultiLab</span>
-              <h3 class="card-title">Introdução à modelagem 3D no MultiLab #TBT</h3>
-              <p class="card-desc">Oficina mão na massa com Hellen Rodrigues e Marcelo Senna, apresentada por Natália Xavier.</p>
-              <div class="card-actions">
-                <a href="https://youtube.com/shorts/yolrCLssg0Y?si=Fv83XQXiCc40qcOC" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 16 -->
-          <article class="video-card">
-            <a href="https://youtube.com/shorts/1gE8-9aVKZo" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/1gE8-9aVKZo/hqdefault.jpg" alt="Formação ANDAR 2026" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-red">⚡ Shorts • #TBT ANDAR</span>
-              <h3 class="card-title">#TBT Primeira formação da ANDAR de 2026</h3>
-              <p class="card-desc">Encontro inaugural (24/03/2026) na MultiRio com Natália Xavier, Angelina Moreira, Hellen Rodrigues, Fabio Dias e André Glasner.</p>
-              <div class="card-actions">
-                <a href="https://youtube.com/shorts/1gE8-9aVKZo" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 17 -->
-          <article class="video-card">
-            <a href="https://youtube.com/shorts/jXydFwTe2ow?si=F7tDTJUfpREhVec2" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/jXydFwTe2ow/hqdefault.jpg" alt="Primeiro MOVA" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-red">⚡ Shorts • MOVA</span>
-              <h3 class="card-title">Uma semana do nosso primeiro MOVA!</h3>
-              <p class="card-desc">Retrospectiva da 1ª edição do MOVA com Natália Xavier, Angelina Moreira, Tatiana Varzea e Caio Abitbol.</p>
-              <div class="card-actions">
-                <a href="https://youtube.com/shorts/jXydFwTe2ow?si=F7tDTJUfpREhVec2" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-                <a href="https://multi.rio/index.php/sala-de-imprensa/18886-mova-especialistas-discutem-educacao-midiatica-e-escola-mundo-digital" target="_blank" rel="noopener noreferrer" class="btn-web">🌐 Portal</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 18 -->
-          <article class="video-card">
-            <a href="https://youtube.com/shorts/EnG9wc1Eljo" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/EnG9wc1Eljo/hqdefault.jpg" alt="MultiRio nas Férias" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-red">⚡ Shorts • #TBT Férias</span>
-              <h3 class="card-title">Hoje é dia de #TBT com MultiRio nas Férias!</h3>
-              <p class="card-desc">Ações presenciais em parceria com a SMTE levando contação de histórias, jogos digitais e oficinas para famílias.</p>
-              <div class="card-actions">
-                <a href="https://youtube.com/shorts/EnG9wc1Eljo" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-                <a href="https://multi.rio/index.php/sala-de-imprensa/18810-multirio-nas-f%C3%A9rias-site-gratuito-para-crian%C3%A7as-e-adolescentes" target="_blank" rel="noopener noreferrer" class="btn-web">🌐 Portal</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 19 -->
-          <article class="video-card">
-            <a href="https://youtube.com/shorts/Ap_bSyOcNuk?si=d5JtNQBiFQ5s9HhR" target="_blank" rel="noopener noreferrer" class="card-thumb-link">
-              <img src="https://img.youtube.com/vi/Ap_bSyOcNuk/hqdefault.jpg" alt="MultiRio Futebol Clube" loading="lazy" class="card-thumb" />
-            </a>
-            <div class="card-body">
-              <span class="card-badge badge-red">⚡ Shorts • #TBT</span>
-              <h3 class="card-title">Lançamento do MultiRio Futebol Clube!</h3>
-              <p class="card-desc">Lançamento em 10/06 com "Olé! Futebol de Cartas" e minidocumentário, com Natália Xavier, Angelina Moreira e equipe.</p>
-              <div class="card-actions">
-                <a href="https://youtube.com/shorts/Ap_bSyOcNuk?si=d5JtNQBiFQ5s9HhR" target="_blank" rel="noopener noreferrer" class="btn-yt">▶ YouTube</a>
-                <a href="https://multi.rio/index.php/noticias/18871-experiencias-multirio-projeto-mr-futebol-clube" target="_blank" rel="noopener noreferrer" class="btn-web">🌐 Portal</a>
-              </div>
-            </div>
-          </article>
+        <div class="carousel-controls">
+          <button type="button" class="nav-btn" aria-label="Anterior" onclick="scrollTrack('track-2', -1)">‹</button>
+          <button type="button" class="nav-btn" aria-label="Próximo" onclick="scrollTrack('track-2', 1)">›</button>
         </div>
-      </section>
+      </div>
 
-    </main>
+      <div class="carousel-track" id="track-2">
+        <!-- Card 6 -->
+        <article class="article-card">
+          <a href="https://www.youtube.com/live/WaYwa39qV3A?si=7jY_9YpqQFagjjns" target="_blank" rel="noopener noreferrer" class="thumb-link">
+            <img src="https://img.youtube.com/vi/WaYwa39qV3A/hqdefault.jpg" alt="Semana de Educação Midiática" loading="lazy" />
+            <span class="play-pill">▶ Live</span>
+          </a>
+          <div class="card-content">
+            <span class="meta-label">Live • Educação Midiática</span>
+            <h3 class="card-heading">
+              <a href="https://www.youtube.com/live/WaYwa39qV3A?si=7jY_9YpqQFagjjns" target="_blank" rel="noopener noreferrer">Educação Midiática e IA: como formar sujeitos críticos?</a>
+            </h3>
+            <p class="card-excerpt">Semana Brasileira de Educação Midiática com Gi Santos, Patrícia Travassos, Natália Xavier e Angelina Moreira.</p>
+            <div class="card-footer">
+              <a href="https://www.youtube.com/live/WaYwa39qV3A?si=7jY_9YpqQFagjjns" target="_blank" rel="noopener noreferrer" class="action-watch">▶ YouTube ↗</a>
+              <a href="https://multi.rio/index.php/noticias/18777-multirio-semana-brasileira-educacao-midiatica" target="_blank" rel="noopener noreferrer" class="action-read">Portal MultiRio ↗</a>
+            </div>
+          </div>
+        </article>
 
-    <!-- Footer -->
-    <footer class="footer">
-      Acervo audiovisual e documental de Natália Xavier na MultiRio • 2025/2026
+        <!-- Card 7 -->
+        <article class="article-card">
+          <a href="https://youtu.be/cKwI5gjOwfA?si=_hvAkoPBsPcPzIsT" target="_blank" rel="noopener noreferrer" class="thumb-link">
+            <img src="https://img.youtube.com/vi/cKwI5gjOwfA/hqdefault.jpg" alt="Rio Innovation Week 2026" loading="lazy" />
+            <span class="play-pill">▶ Painel</span>
+          </a>
+          <div class="card-content">
+            <span class="meta-label">Rio Innovation Week</span>
+            <h3 class="card-heading">
+              <a href="https://youtu.be/cKwI5gjOwfA?si=_hvAkoPBsPcPzIsT" target="_blank" rel="noopener noreferrer">Tecnologia para Todos: A IA na Educação Inclusiva</a>
+            </h3>
+            <p class="card-excerpt">Painel no Inclusive Talks com Natália Xavier, Angelina Moreira e Caio Abitbol sobre acessibilidade e personalização.</p>
+            <div class="card-footer">
+              <a href="https://youtu.be/cKwI5gjOwfA?si=_hvAkoPBsPcPzIsT" target="_blank" rel="noopener noreferrer" class="action-watch">▶ Assistir no YouTube ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 8 -->
+        <article class="article-card">
+          <a href="https://youtu.be/9zNYNB3U56U" target="_blank" rel="noopener noreferrer" class="thumb-link">
+            <img src="https://img.youtube.com/vi/9zNYNB3U56U/hqdefault.jpg" alt="TEA: Conhecer para Incluir" loading="lazy" />
+            <span class="play-pill">▶ Curso</span>
+          </a>
+          <div class="card-content">
+            <span class="meta-label">Multiplica • Inclusão</span>
+            <h3 class="card-heading">
+              <a href="https://youtu.be/9zNYNB3U56U" target="_blank" rel="noopener noreferrer">Apresentação do curso 'TEA: Conhecer para Incluir'</a>
+            </h3>
+            <p class="card-excerpt">Boas-vindas de Natália Xavier na plataforma Multiplica para formação gratuita e inclusiva de educadores e famílias.</p>
+            <div class="card-footer">
+              <a href="https://youtu.be/9zNYNB3U56U" target="_blank" rel="noopener noreferrer" class="action-watch">▶ Assistir no YouTube ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 9 -->
+        <article class="article-card">
+          <a href="https://youtu.be/6WNVAT0RMZc" target="_blank" rel="noopener noreferrer" class="thumb-link">
+            <img src="https://img.youtube.com/vi/6WNVAT0RMZc/hqdefault.jpg" alt="Cartografias de Boas Práticas" loading="lazy" />
+            <span class="play-pill">▶ Certificação</span>
+          </a>
+          <div class="card-content">
+            <span class="meta-label">Certificação • 22/01/2026</span>
+            <h3 class="card-heading">
+              <a href="https://youtu.be/6WNVAT0RMZc" target="_blank" rel="noopener noreferrer">Cartografias de Boas Práticas da Rede</a>
+            </h3>
+            <p class="card-excerpt">Encontro em 22/01/2026 conduzido por Hellen Marques com Natália Xavier e Angelina Moreira.</p>
+            <div class="card-footer">
+              <a href="https://youtu.be/6WNVAT0RMZc" target="_blank" rel="noopener noreferrer" class="action-watch">▶ YouTube ↗</a>
+              <a href="https://multi.rio/index.php/noticias/18806-cartografias-multirio-certifica-pr%C3%A1ticas-e-fortalece-a-troca-na-rede" target="_blank" rel="noopener noreferrer" class="action-read">Portal MultiRio ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 10 -->
+        <article class="article-card">
+          <a href="https://youtube.com/shorts/y_BlXCgmNPY?si=UbUy3ysUIP8cbtsD" target="_blank" rel="noopener noreferrer" class="thumb-link">
+            <img src="https://img.youtube.com/vi/y_BlXCgmNPY/hqdefault.jpg" alt="Tudo Conta no FestMat" loading="lazy" />
+            <span class="play-pill">▶ Shorts</span>
+          </a>
+          <div class="card-content">
+            <span class="meta-label terracotta">Shorts • FestMat</span>
+            <h3 class="card-heading">
+              <a href="https://youtube.com/shorts/y_BlXCgmNPY?si=UbUy3ysUIP8cbtsD" target="_blank" rel="noopener noreferrer">MultiRio lança plataforma Tudo Conta no FestMat</a>
+            </h3>
+            <p class="card-excerpt">Lançamento no IMPA apresentado por Natália Xavier, Carolina Antonucci e André Glasner.</p>
+            <div class="card-footer">
+              <a href="https://youtube.com/shorts/y_BlXCgmNPY?si=UbUy3ysUIP8cbtsD" target="_blank" rel="noopener noreferrer" class="action-watch">▶ YouTube ↗</a>
+              <a href="https://multi.rio/index.php/material-de-estudo/18878-tudo-conta" target="_blank" rel="noopener noreferrer" class="action-read">Portal MultiRio ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 11 -->
+        <article class="article-card">
+          <a href="https://youtube.com/shorts/TDmNpekhOL4?si=B4B_alcJKGL_8ABS" target="_blank" rel="noopener noreferrer" class="thumb-link">
+            <img src="https://img.youtube.com/vi/TDmNpekhOL4/hqdefault.jpg" alt="4º Encontro Internacional" loading="lazy" />
+            <span class="play-pill">▶ Shorts</span>
+          </a>
+          <div class="card-content">
+            <span class="meta-label terracotta">Shorts • Internacional</span>
+            <h3 class="card-heading">
+              <a href="https://youtube.com/shorts/TDmNpekhOL4?si=B4B_alcJKGL_8ABS" target="_blank" rel="noopener noreferrer">MultiRio no 4º Encontro Internacional de Ed. Midiática</a>
+            </h3>
+            <p class="card-excerpt">Oficina na ESPM Tech sobre IA em sala de aula com Natália Xavier, Angelina Moreira e Fábio Dias de Mendonça.</p>
+            <div class="card-footer">
+              <a href="https://youtube.com/shorts/TDmNpekhOL4?si=B4B_alcJKGL_8ABS" target="_blank" rel="noopener noreferrer" class="action-watch">▶ YouTube ↗</a>
+              <a href="https://multi.rio/index.php/noticias/18867-multirio-participa-de-encontro-internacional-de-educacao-midiatica" target="_blank" rel="noopener noreferrer" class="action-read">Portal MultiRio ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CARROSSEL 3: SHORTS, #TBT & CIDADANIA DIGITAL (CARDS VERTICAIS) -->
+    <section class="carousel-section" aria-labelledby="sec-shorts">
+      <div class="section-head">
+        <div>
+          <h2 id="sec-shorts" class="section-heading">Shorts, #TBT &amp; Cidadania Digital</h2>
+          <p class="section-note">Pílulas audiovisuais em formato vertical no YouTube →</p>
+        </div>
+        <div class="carousel-controls">
+          <button type="button" class="nav-btn" aria-label="Anterior" onclick="scrollTrack('track-3', -1)">‹</button>
+          <button type="button" class="nav-btn" aria-label="Próximo" onclick="scrollTrack('track-3', 1)">›</button>
+        </div>
+      </div>
+
+      <div class="carousel-track" id="track-3">
+        <!-- Card 12 -->
+        <article class="short-card">
+          <a href="https://youtube.com/shorts/EOjqHNOwSKM" target="_blank" rel="noopener noreferrer" class="short-poster">
+            <img src="https://img.youtube.com/vi/EOjqHNOwSKM/hqdefault.jpg" alt="Revolta das Crianças no Roblox" loading="lazy" />
+            <div class="short-overlay">
+              <span class="short-tag">Shorts • Opinião</span>
+              <h3 class="short-title">Revolta das Crianças no Roblox: Cidadania Digital</h3>
+            </div>
+          </a>
+          <div class="short-meta">
+            <p class="short-desc">Análise de Natália Xavier sobre verificação facial, chats e Educação Midiática como caminho para ética e pensamento crítico.</p>
+            <div class="card-footer">
+              <a href="https://youtube.com/shorts/EOjqHNOwSKM" target="_blank" rel="noopener noreferrer" class="action-watch">▶ YouTube ↗</a>
+              <a href="https://multi.rio/index.php/pensando-educacao/18811-revolta-roblox-cidadania-digital" target="_blank" rel="noopener noreferrer" class="action-read">Portal ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 13 -->
+        <article class="short-card">
+          <a href="https://youtube.com/shorts/yDRDWFANES0?si=aZogM2OWExxCuKSF" target="_blank" rel="noopener noreferrer" class="short-poster">
+            <img src="https://img.youtube.com/vi/yDRDWFANES0/hqdefault.jpg" alt="Semana de Educação Midiática" loading="lazy" />
+            <div class="short-overlay">
+              <span class="short-tag">Shorts • Convite</span>
+              <h3 class="short-title">Desafios da educação no mundo digital</h3>
+            </div>
+          </a>
+          <div class="short-meta">
+            <p class="short-desc">Convite para a Semana de Educação Midiática (03/11) com Giselle Santos, Natália Xavier, Angelina Moreira e Hugo Nepomuceno.</p>
+            <div class="card-footer">
+              <a href="https://youtube.com/shorts/yDRDWFANES0?si=aZogM2OWExxCuKSF" target="_blank" rel="noopener noreferrer" class="action-watch">▶ YouTube ↗</a>
+              <a href="https://multi.rio/index.php/noticias/18777-multirio-semana-brasileira-educacao-midiatica" target="_blank" rel="noopener noreferrer" class="action-read">Portal ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 14 -->
+        <article class="short-card">
+          <a href="https://youtube.com/shorts/mXCVTS7MeyQ" target="_blank" rel="noopener noreferrer" class="short-poster">
+            <img src="https://img.youtube.com/vi/mXCVTS7MeyQ/hqdefault.jpg" alt="Rotina nas férias" loading="lazy" />
+            <div class="short-overlay">
+              <span class="short-tag">Shorts • Dicas</span>
+              <h3 class="short-title">Como manter a rotina das crianças nas férias? 5 dicas</h3>
+            </div>
+          </a>
+          <div class="short-meta">
+            <p class="short-desc">Orientações práticas da pedagoga Natália Xavier para pais organizarem uma rotina equilibrada no recesso escolar.</p>
+            <div class="card-footer">
+              <a href="https://youtube.com/shorts/mXCVTS7MeyQ" target="_blank" rel="noopener noreferrer" class="action-watch">▶ Assistir no YouTube ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 15 -->
+        <article class="short-card">
+          <a href="https://youtube.com/shorts/yolrCLssg0Y?si=Fv83XQXiCc40qcOC" target="_blank" rel="noopener noreferrer" class="short-poster">
+            <img src="https://img.youtube.com/vi/yolrCLssg0Y/hqdefault.jpg" alt="Modelagem 3D no MultiLab" loading="lazy" />
+            <div class="short-overlay">
+              <span class="short-tag">Shorts • MultiLab</span>
+              <h3 class="short-title">Introdução à modelagem 3D no MultiLab #TBT</h3>
+            </div>
+          </a>
+          <div class="short-meta">
+            <p class="short-desc">Oficina mão na massa com Hellen Rodrigues e Marcelo Senna, apresentada por Natália Xavier.</p>
+            <div class="card-footer">
+              <a href="https://youtube.com/shorts/yolrCLssg0Y?si=Fv83XQXiCc40qcOC" target="_blank" rel="noopener noreferrer" class="action-watch">▶ Assistir no YouTube ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 16 -->
+        <article class="short-card">
+          <a href="https://youtube.com/shorts/1gE8-9aVKZo" target="_blank" rel="noopener noreferrer" class="short-poster">
+            <img src="https://img.youtube.com/vi/1gE8-9aVKZo/hqdefault.jpg" alt="Formação ANDAR 2026" loading="lazy" />
+            <div class="short-overlay">
+              <span class="short-tag">Shorts • #TBT ANDAR</span>
+              <h3 class="short-title">#TBT Primeira formação da ANDAR de 2026</h3>
+            </div>
+          </a>
+          <div class="short-meta">
+            <p class="short-desc">Encontro inaugural (24/03/2026) na MultiRio com Natália Xavier, Angelina Moreira, Hellen Rodrigues, Fabio Dias e André Glasner.</p>
+            <div class="card-footer">
+              <a href="https://youtube.com/shorts/1gE8-9aVKZo" target="_blank" rel="noopener noreferrer" class="action-watch">▶ Assistir no YouTube ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 17 -->
+        <article class="short-card">
+          <a href="https://youtube.com/shorts/jXydFwTe2ow?si=F7tDTJUfpREhVec2" target="_blank" rel="noopener noreferrer" class="short-poster">
+            <img src="https://img.youtube.com/vi/jXydFwTe2ow/hqdefault.jpg" alt="Primeiro MOVA" loading="lazy" />
+            <div class="short-overlay">
+              <span class="short-tag">Shorts • MOVA</span>
+              <h3 class="short-title">Uma semana do nosso primeiro MOVA!</h3>
+            </div>
+          </a>
+          <div class="short-meta">
+            <p class="short-desc">Retrospectiva da 1ª edição do MOVA com Natália Xavier, Angelina Moreira, Tatiana Varzea e Caio Abitbol.</p>
+            <div class="card-footer">
+              <a href="https://youtube.com/shorts/jXydFwTe2ow?si=F7tDTJUfpREhVec2" target="_blank" rel="noopener noreferrer" class="action-watch">▶ YouTube ↗</a>
+              <a href="https://multi.rio/index.php/sala-de-imprensa/18886-mova-especialistas-discutem-educacao-midiatica-e-escola-mundo-digital" target="_blank" rel="noopener noreferrer" class="action-read">Portal ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 18 -->
+        <article class="short-card">
+          <a href="https://youtube.com/shorts/EnG9wc1Eljo" target="_blank" rel="noopener noreferrer" class="short-poster">
+            <img src="https://img.youtube.com/vi/EnG9wc1Eljo/hqdefault.jpg" alt="MultiRio nas Férias" loading="lazy" />
+            <div class="short-overlay">
+              <span class="short-tag">Shorts • #TBT Férias</span>
+              <h3 class="short-title">Hoje é dia de #TBT com MultiRio nas Férias!</h3>
+            </div>
+          </a>
+          <div class="short-meta">
+            <p class="short-desc">Ações presenciais em parceria com a SMTE levando contação de histórias, jogos digitais e oficinas para famílias.</p>
+            <div class="card-footer">
+              <a href="https://youtube.com/shorts/EnG9wc1Eljo" target="_blank" rel="noopener noreferrer" class="action-watch">▶ YouTube ↗</a>
+              <a href="https://multi.rio/index.php/sala-de-imprensa/18810-multirio-nas-f%C3%A9rias-site-gratuito-para-crian%C3%A7as-e-adolescentes" target="_blank" rel="noopener noreferrer" class="action-read">Portal ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Card 19 -->
+        <article class="short-card">
+          <a href="https://youtube.com/shorts/Ap_bSyOcNuk?si=d5JtNQBiFQ5s9HhR" target="_blank" rel="noopener noreferrer" class="short-poster">
+            <img src="https://img.youtube.com/vi/Ap_bSyOcNuk/hqdefault.jpg" alt="MultiRio Futebol Clube" loading="lazy" />
+            <div class="short-overlay">
+              <span class="short-tag">Shorts • #TBT</span>
+              <h3 class="short-title">Lançamento do MultiRio Futebol Clube!</h3>
+            </div>
+          </a>
+          <div class="short-meta">
+            <p class="short-desc">Lançamento em 10/06 com "Olé! Futebol de Cartas" e minidocumentário, com Natália Xavier, Angelina Moreira e equipe.</p>
+            <div class="card-footer">
+              <a href="https://youtube.com/shorts/Ap_bSyOcNuk?si=d5JtNQBiFQ5s9HhR" target="_blank" rel="noopener noreferrer" class="action-watch">▶ YouTube ↗</a>
+              <a href="https://multi.rio/index.php/noticias/18871-experiencias-multirio-projeto-mr-futebol-clube" target="_blank" rel="noopener noreferrer" class="action-read">Portal ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Rodapé Editorial -->
+    <footer class="editorial-footer">
+      <span>Acervo audiovisual e documental de Natália Xavier na MultiRio • 2025/2026</span>
+      <span>Empresa Municipal de Multimeios • Prefeitura do Rio</span>
     </footer>
 
-  </div>
+  </main>
 
   <script>
-    function scrollCarousel(trackId, direction) {
+    function scrollTrack(trackId, direction) {
       const track = document.getElementById(trackId);
       if (!track) return;
-      const scrollAmount = 556; // Desloca aproximadamente 2 cards por clique
+      const step = trackId === 'track-3' ? 556 : 684;
       track.scrollBy({
-        left: direction * scrollAmount,
+        left: direction * step,
         behavior: 'smooth'
       });
     }
