@@ -478,9 +478,9 @@
       text-decoration: underline;
     }
 
-    /* Cards Verticais para o Carrossel de Shorts */
+    /* Cards Verticais para os Carrosséis de Shorts e Pausa no Feed */
     .short-card {
-      flex: 0 0 256px;
+      flex: 0 0 290px;
       scroll-snap-align: start;
       background-color: var(--bg-surface);
       border: 1px solid var(--border-hairline);
@@ -500,7 +500,7 @@
     .short-poster {
       display: block;
       position: relative;
-      aspect-ratio: 9 / 13;
+      aspect-ratio: 9 / 12;
       overflow: hidden;
       background-color: #141518;
       text-decoration: none;
@@ -520,11 +520,11 @@
     .short-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(to top, rgba(15, 16, 20, 0.88) 0%, rgba(15, 16, 20, 0.2) 55%, transparent 100%);
+      background: linear-gradient(to top, rgba(15, 16, 20, 0.9) 0%, rgba(15, 16, 20, 0.25) 58%, transparent 100%);
       display: flex;
       flex-direction: column;
       justify-content: flex-end;
-      padding: 16px;
+      padding: 18px;
       color: #FFFFFF;
     }
 
@@ -539,14 +539,14 @@
 
     .short-title {
       font-family: var(--font-serif);
-      font-size: 17px;
+      font-size: 18px;
       font-weight: 600;
       line-height: 1.25;
       color: #FFFFFF;
     }
 
     .short-meta {
-      padding: 15px 16px;
+      padding: 16px 18px;
       display: flex;
       flex-direction: column;
       flex: 1;
@@ -556,7 +556,7 @@
 
     .short-desc {
       font-size: 12.5px;
-      line-height: 1.5;
+      line-height: 1.54;
       color: var(--ink-secondary);
     }
 
@@ -603,7 +603,7 @@
         flex: 0 0 282px;
       }
       .short-card {
-        flex: 0 0 232px;
+        flex: 0 0 250px;
       }
     }
   </style>
@@ -619,7 +619,7 @@
         <span class="masthead-sub">MultiRio • 2025–2026</span>
       </div>
       <a href="https://www.linkedin.com/in/nataliaxavier/" target="_blank" rel="noopener noreferrer" class="masthead-link">
-        linkedin ↗
+        LinkedIn ↗
       </a>
     </div>
   </header>
@@ -662,11 +662,62 @@
             <a href="https://www.youtube.com/shorts/8KvGMxDWrO0" target="_blank" rel="noopener noreferrer" class="btn-editorial-primary">
               ▶ Assistir Institucional MultiRio ↗
             </a>
-            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <!-- CARROSSEL 1: SÉRIE AÍ, PROF! (IA NA PRÁTICA DOCENTE) -->
+    <!-- CARROSSEL 1: SÉRIE PAUSA NO FEED -->
+    <section class="carousel-section" aria-labelledby="sec-pausanofeed">
+      <div class="section-head">
+        <div>
+          <h2 id="sec-pausanofeed" class="section-heading">Série "Pausa no Feed" — MultiRio &amp; YouTube Edu</h2>
+          <p class="section-note">Parceria voltada ao enfrentamento da desinformação e educação midiática nas redes sociais →</p>
+        </div>
+        <div class="carousel-controls">
+          <button type="button" class="nav-btn" aria-label="Anterior" onclick="scrollTrack('track-pausa', -1)">‹</button>
+          <button type="button" class="nav-btn" aria-label="Próximo" onclick="scrollTrack('track-pausa', 1)">›</button>
+        </div>
+      </div>
+
+      <div class="carousel-track" id="track-pausa">
+        <!-- Pausa no Feed 1 -->
+        <article class="short-card">
+          <a href="https://youtu.be/6FT-wDdE7cc?si=gmXUY_vWjn1OHUyT" target="_blank" rel="noopener noreferrer" class="short-poster">
+            <img src="https://img.youtube.com/vi/6FT-wDdE7cc/hqdefault.jpg" alt="Print não é verdade absoluta e vamos provar" loading="lazy" />
+            <div class="short-overlay">
+              <span class="short-tag">Pausa no Feed • Checagem Crítica</span>
+              <h3 class="short-title">Print não é verdade absoluta e vamos provar</h3>
+            </div>
+          </a>
+          <div class="short-meta">
+            <p class="short-desc">Orienta sobre a checagem crítica diante de capturas de tela compartilhadas nas redes sociais, destacando três perguntas essenciais: quem publicou, onde está o conteúdo original e qual é o contexto real da informação.</p>
+            <div class="card-footer">
+              <a href="https://youtu.be/6FT-wDdE7cc?si=gmXUY_vWjn1OHUyT" target="_blank" rel="noopener noreferrer" class="action-watch">▶ Assistir no YouTube ↗</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Pausa no Feed 2 -->
+        <article class="short-card">
+          <a href="https://youtu.be/rfFRBWD4Zj8?si=-D47EHg9YstU09xU" target="_blank" rel="noopener noreferrer" class="short-poster">
+            <img src="https://img.youtube.com/vi/rfFRBWD4Zj8/hqdefault.jpg" alt="Se muita gente assistiu, o vídeo traz verdades. Certo? Errado!" loading="lazy" />
+            <div class="short-overlay">
+              <span class="short-tag">Pausa no Feed • Episódio Inaugural</span>
+              <h3 class="short-title">Se muita gente assitiu, o vídeo traz verdades. Certo? Errado! Entenda por quê!</h3>
+            </div>
+          </a>
+          <div class="short-meta">
+            <p class="short-desc">Episódio inaugural que desconstrói a concepção de que elevado volume de visualizações comprova a veracidade de uma publicação, destacando que algoritmos apenas contabilizam métricas de engajamento e cabe aos usuários exercer uma postura analítica e crítica.</p>
+            <div class="card-footer">
+              <a href="https://youtu.be/rfFRBWD4Zj8?si=-D47EHg9YstU09xU" target="_blank" rel="noopener noreferrer" class="action-watch">▶ Assistir no YouTube ↗</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- CARROSSEL 2: SÉRIE AÍ, PROF! (IA NA PRÁTICA DOCENTE) -->
     <section class="carousel-section" aria-labelledby="sec-aiprof">
       <div class="section-head">
         <div>
@@ -772,7 +823,7 @@
       </div>
     </section>
 
-    <!-- CARROSSEL 2: DESTAQUES, LIVES & FORMAÇÃO INCLUSIVA -->
+    <!-- CARROSSEL 3: DESTAQUES, LIVES & FORMAÇÃO INCLUSIVA -->
     <section class="carousel-section" aria-labelledby="sec-destaques">
       <div class="section-head">
         <div>
@@ -900,7 +951,7 @@
       </div>
     </section>
 
-    <!-- CARROSSEL 3: SHORTS, #TBT & CIDADANIA DIGITAL (CARDS VERTICAIS) -->
+    <!-- CARROSSEL 4: SHORTS, #TBT & CIDADANIA DIGITAL (CARDS VERTICAIS) -->
     <section class="carousel-section" aria-labelledby="sec-shorts">
       <div class="section-head">
         <div>
@@ -1069,7 +1120,7 @@
     function scrollTrack(trackId, direction) {
       const track = document.getElementById(trackId);
       if (!track) return;
-      const step = trackId === 'track-3' ? 556 : 684;
+      const step = (trackId === 'track-3' || trackId === 'track-pausa') ? 624 : 684;
       track.scrollBy({
         left: direction * step,
         behavior: 'smooth'
@@ -1079,4 +1130,3 @@
 
 </body>
 </html>
-
